@@ -140,3 +140,7 @@ Bu proje **MIT Lisansı** altında sunulmaktadır.
 ---
 
 > *"İz silinmez, sadece doğru bakmayı bilmek gerekir."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
